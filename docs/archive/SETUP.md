@@ -211,6 +211,6 @@ Ambiguity Score를 먼저 채점한다. ai/templates/ambiguity-score.md 템플�
 - [x] cocalendar/CLAUDE.md 작성 (우선순위 헤더 포함)
 - [x] Superpowers `.claude/skills/` 설치 확인
 - [x] Ambiguity Score 템플릿 작성
-- [ ] 최초 커밋 푸시
-- [ ] portfolio에서 cocalendar/ 제거 커밋
-- [ ] 본 SETUP.md를 docs/archive/로 이동 또는 삭제
+- [x] 최초 커밋 푸시
+- [x] portfolio에서 cocalendar/ 제거 커밋
+- [x] 본 SETUP.md를 docs/archive/로 이동 또는 삭제
