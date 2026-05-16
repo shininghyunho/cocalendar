@@ -3,7 +3,7 @@
 - **Date**: 2026-05-15
 - **Status**: Accepted
 - **Decider**: shininghyunho
-- **Related**: `cocalendar/ai_methodology.md` 챕터 10, `cocalendar/ai/research/research-notes.md`
+- **Related**: `cocalendar/ai/ai_methodology.md` 챕터 10, `cocalendar/ai/research/research-notes.md`
 
 ---
 
@@ -112,4 +112,4 @@ Before 값은 cocalendar 이전 portfolio 작업 기준 추정치다. After 측�
 - [Superpowers (obra/superpowers)](https://github.com/obra/superpowers)
 - [Ouroboros (Q00/ouroboros)](https://github.com/Q00/ouroboros)
 - 사전 조사 노트: `cocalendar/ai/research/research-notes.md`
-- 방법론 문서: `cocalendar/ai_methodology.md` 챕터 10
+- 방법론 문서: `cocalendar/ai/ai_methodology.md` 챕터 10
