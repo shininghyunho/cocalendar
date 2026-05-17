@@ -1,17 +1,18 @@
 # cocalendar
 
-AI 에이전트 개발 능력 검증용 캘린더 앱 포트폴리오 프로젝트.
+Portfolio project: calendar app for validating AI agent development skills.
 
-## 디렉토리 컨벤션
+## Directory Conventions
 
-- `ai/decisions/` — ADR (의사결정 기록)
-- `ai/journals/` — 세션 저널 (`YYYY-MM-DD-*.md`)
-- `ai/research/` — 조사·진단 노트
-- `ai/retros/` — 회고록
-- `ai/templates/` — 문서 템플릿
+- `docs/` — project documents (conventions, proposals, etc.); `docs/archive/` for inactive docs
+- `ai/decisions/` — ADRs (decision records)
+- `ai/journals/` — session journals (`YYYY-MM-DD-*.md`)
+- `ai/research/` — research and diagnosis notes
+- `ai/retros/` — retrospectives
+- `ai/templates/` — document templates
 
-## 작업 규칙
+## Work Rules
 
-- 커밋·PR 본문·코드 주석: **한국어** (Superpowers 영어 기본값 무시)
-- Worktree 생성 예외: 1파일 ≤ 10줄 단순 수정은 skip
-- 모든 기능 작업 진입 전: Ambiguity Score 채점 필수 (`ai/templates/ambiguity-score.md`)
+- Commits, PR bodies, code comments: **Korean** (overrides Superpowers English default)
+- Worktree creation exception: skip for single-file changes ≤ 10 lines
+- Before any feature work: Ambiguity Score check required (`ai/templates/ambiguity-score.md`)
