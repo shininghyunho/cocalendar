@@ -1,28 +1,17 @@
-# cocalendar 프로젝트 룰
+# cocalendar
 
-## 룰 우선순위 (위가 우선)
+AI 에이전트 개발 능력 검증용 캘린더 앱 포트폴리오 프로젝트.
 
-1. 사용자 보편 선호 (~/.claude/CLAUDE.md)
-2. 본 프로젝트 룰 (이 파일)
-3. AI 방법론 (@ai/ai_methodology.md)
-4. Superpowers Skills (.claude/skills/*)
+## 디렉토리 컨벤션
 
-## 명시적 오버라이드
+- `ai/decisions/` — ADR (의사결정 기록)
+- `ai/journals/` — 세션 저널 (`YYYY-MM-DD-*.md`)
+- `ai/research/` — 조사·진단 노트
+- `ai/retros/` — 회고록
+- `ai/templates/` — 문서 템플릿
 
-- 커밋 메시지·PR 본문·코드 주석: 한국어 (Superpowers 영어 기본값 무시)
-- Worktree 강제 예외: 1파일 ≤ 10줄 단순 수정은 skip
-- /clear 정책: milestone 종료 시마다 강제
-- 모든 기능 작업 시작 전 Ambiguity Score 채점 (@ai/ai_methodology.md 챕터 1)
+## 작업 규칙
 
-## 기술 스택
-
-(추후 ADR-0002에서 결정)
-
-## 빌드·테스트 명령
-
-(추후 ADR-0002 결정 후 기입)
-
-## 추가 참조
-
-@ai/ai_methodology.md
-@ai/decisions/ADR-0001-toolchain-adoption.md
+- 커밋·PR 본문·코드 주석: **한국어** (Superpowers 영어 기본값 무시)
+- Worktree 생성 예외: 1파일 ≤ 10줄 단순 수정은 skip
+- 모든 기능 작업 진입 전: Ambiguity Score 채점 필수 (`ai/templates/ambiguity-score.md`)

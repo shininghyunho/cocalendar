@@ -33,6 +33,30 @@ Before defining tasks, map out which files will be created or modified and what 
 
 This structure informs the task decomposition. Each task should produce self-contained changes that make sense independently.
 
+## Checkpoints (User Briefing)
+
+**Every Task MUST end with a Checkpoint step.** This is non-negotiable — do not skip even if the next task seems obvious.
+
+Checkpoint step template (append to every Task):
+
+```markdown
+- [ ] **Step N: Checkpoint — 사용자 브리핑 후 대기**
+
+Post this before starting the next task:
+
+## Task [N] 완료
+
+**한 일**: [1~2줄 요약]
+**핵심 발견**: [bullet, 없으면 생략]
+**다음 단계**: Task [N+1] — [설명 + 예상 산출물]
+
+계속 진행할까요? 수정할 사항이 있으면 말씀해주세요.
+```
+
+**Do not proceed to the next Task until the user explicitly confirms.**
+
+---
+
 ## Bite-Sized Task Granularity
 
 **Each step is one action (2-5 minutes):**
