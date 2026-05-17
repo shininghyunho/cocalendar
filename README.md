@@ -17,6 +17,10 @@
 
 기술 스택·데이터 모델 미확정. 제품 개요는 `docs/proposal.md` 참고.
 
+## AI 협업 방식
+
+이 프로젝트는 Claude Code와 함께 개발됩니다. 협업 규칙은 [CLAUDE.md](CLAUDE.md)와 [ai/journals/](ai/journals/)를 참고하세요.
+
 ## 주요 문서
 
 | 경로 | 내용 |
