@@ -1,9 +1,7 @@
 import { http, HttpResponse } from "msw";
-import { mockEvents, CalendarEvent } from "../fixtures/events";
+import { CalendarEvent, events } from "../fixtures/events";
 import { mockChannels } from "../fixtures/channels";
 import { getSessionUser } from "../session";
-
-const events: CalendarEvent[] = [...mockEvents];
 
 export const adminHandlers = [
   http.post("/admin/channels/:id/events", async ({ request, params, cookies }) => {

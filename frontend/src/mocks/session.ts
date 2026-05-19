@@ -7,7 +7,13 @@ export function getSessionUser(cookiesOrHeader: string | null | Record<string, s
   const value =
     typeof cookiesOrHeader === "string"
       ? Object.fromEntries(
-          cookiesOrHeader.split(";").map((c) => c.trim().split("=").map(decodeURIComponent))
+          cookiesOrHeader.split(";").map((c) => {
+            const eqIdx = c.trim().indexOf("=");
+            return [
+              decodeURIComponent(c.trim().slice(0, eqIdx)),
+              decodeURIComponent(c.trim().slice(eqIdx + 1)),
+            ];
+          })
         )[MOCK_SESSION_COOKIE]
       : cookiesOrHeader[MOCK_SESSION_COOKIE];
   if (value === "member") return mockUser;

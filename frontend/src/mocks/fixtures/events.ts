@@ -25,3 +25,5 @@ export const mockEvents: CalendarEvent[] = [
     endTime: "2026-05-20T18:00:00+09:00",
   },
 ];
+
+export const events: CalendarEvent[] = [...mockEvents];

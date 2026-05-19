@@ -25,6 +25,7 @@ export const channelsHandlers = [
       description: body.description,
       color: body.color,
       ownerId: user.id,
+      subscriberCount: 0,
     };
     return HttpResponse.json(newChannel, { status: 201 });
   }),
