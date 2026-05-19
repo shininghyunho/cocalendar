@@ -15,7 +15,7 @@ Portfolio project: calendar app for validating AI agent development skills.
 
 - Commits, PR bodies, code comments: **Korean** (overrides Superpowers English default)
 - Worktree creation exception: skip for single-file changes ≤ 10 lines
-- Before any feature work: Ambiguity Score check required (`ai/templates/ambiguity-score.md`)
+- Before any code change (features, tooling, config, infra included): invoke `brainstorming` skill first. Ambiguity Score alone is not enough — skill invocation must precede any implementation.
 - Every code change: Issue → branch → PR. Use `docs/branch-strategy.md`.
 
 ## Issue & PR Workflow
@@ -30,6 +30,7 @@ Full rules: `docs/branch-strategy.md`.
 ### Finishing work
 3. Create PR to `dev` with `gh pr create`
 4. PR body must include `Closes #N` (or `Part of #N, Closes #M` for sub-tasks)
+5. After PR is merged, close the issue manually with `gh issue close #N` — GitHub only auto-closes issues when merging into the default branch (main), not dev
 
 ### Granularity
 - Default: one Issue per feature
