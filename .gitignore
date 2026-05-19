@@ -1,2 +1,4 @@
 .superpowers-src/
 .claude/local/
+node_modules/
+package-lock.json

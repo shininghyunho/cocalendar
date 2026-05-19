@@ -5,9 +5,7 @@ export default function CalendarPage() {
         <h1 className="text-xl font-semibold">캘린더 메인</h1>
         {/* MonthlyCalendar */}
       </section>
-      <aside className="w-64">
-        {/* ChannelFilterSidebar */}
-      </aside>
+      <aside className="w-64">{/* ChannelFilterSidebar */}</aside>
     </div>
   );
 }
