@@ -16,6 +16,25 @@ Portfolio project: calendar app for validating AI agent development skills.
 - Commits, PR bodies, code comments: **Korean** (overrides Superpowers English default)
 - Worktree creation exception: skip for single-file changes ≤ 10 lines
 - Before any feature work: Ambiguity Score check required (`ai/templates/ambiguity-score.md`)
+- Every code change: Issue → branch → PR. Use `docs/branch-strategy.md`.
+
+## Issue & PR Workflow
+
+Every code change follows: Issue → branch → PR.
+Full rules: `docs/branch-strategy.md`.
+
+### Starting work
+1. Create Issue with `gh issue create` (use the matching template)
+2. Create branch from `dev`: `타입/#이슈번호-설명`
+
+### Finishing work
+3. Create PR to `dev` with `gh pr create`
+4. PR body must include `Closes #N` (or `Part of #N, Closes #M` for sub-tasks)
+
+### Granularity
+- Default: one Issue per feature
+- Complex feature: Parent Issue + Sub-task Issues (see branch-strategy.md)
+- Skip Issue/PR only for single-file doc changes ≤ 10 lines
 
 ## Introducing Additional Features
 
