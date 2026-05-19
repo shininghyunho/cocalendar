@@ -139,6 +139,8 @@ export function getSessionUser(cookieHeader: string | null) {
 
 인증이 필요한 핸들러는 `getSessionUser()`를 호출해 `null`이면 `401`을 반환한다.
 
+Owner 체크가 필요한 핸들러(Events POST/PATCH/DELETE)는 `user.role === 'ADMIN'` 이거나 `channel.ownerId === user.id` 인 경우에만 성공 응답을 반환하고, 그 외에는 `403`을 반환한다. mock에서 Owner는 `mockAdminUser`(id: 2)이며 `mockChannels`의 `ownerId: 2`와 일치하도록 고정한다.
+
 ---
 
 ## 핸들러
