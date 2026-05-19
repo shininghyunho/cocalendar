@@ -17,15 +17,48 @@ Portfolio project: calendar app for validating AI agent development skills.
 - Worktree creation exception: skip for single-file changes ≤ 10 lines
 - Before any feature work: Ambiguity Score check required (`ai/templates/ambiguity-score.md`)
 
+## Introducing Additional Features
+
+Only introduce non-essential additions (indexes, caching, libraries, patterns, etc.) when real benefit is proven. Adding something because it "seems good" is not enough.
+
+Before introducing anything, explicitly state all three:
+- **Before**: what problem exists without it
+- **After**: what concretely improves
+- **Side effect**: cost or downside (write overhead, build size, complexity, etc.)
+
+If any of the three is unclear, do not introduce it.
+
+## Multi-step Tasks
+
+For tasks with 2 or more steps, stop after each step and wait for feedback — do not proceed to the next step automatically.
+
+After each step, briefly report:
+1. What was done in this step
+2. Anything notable found
+3. What the next step will be
+
+Do not start the next step unless the user explicitly says to continue.
+
 ## Model Switching
 
 Default model: **Sonnet** (research, execution, writing).
 
-Switch to **Opus** when the task involves a foundational decision that changes project direction:
+### When to switch to Opus
+
+Switch only when a foundational decision that changes project direction is needed:
 - Roadmap restructuring
 - PRD scope or structure decisions
 - Architecture direction (tech stack, major patterns)
 
-When one of the above is detected, say: "이 작업은 Opus에서 진행하는 게 좋습니다. `/model` 로 전환 후 진행해 주세요."
+When proposing a switch, always include the return condition — **never omit it**:
+> "이 작업은 Opus에서 진행하는 게 좋습니다. `/model`로 전환 후 진행해 주세요.
+> **[specific deliverable]이 확정되면 Sonnet으로 복귀하세요.**"
 
-After the Opus session: stop at the plan/decision. Return to Sonnet for execution.
+Example: "로드맵 구조 확정 후 Sonnet으로 복귀하세요."
+
+### When to return to Sonnet
+
+Return immediately after the decision is finalized — before any execution begins.
+
+- Opus: decisions only
+- Sonnet: all execution (coding, writing docs, ERD, DB schema, etc.)
