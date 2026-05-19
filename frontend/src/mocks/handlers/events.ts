@@ -22,8 +22,8 @@ export const eventsHandlers = [
     return HttpResponse.json(result);
   }),
 
-  http.post("/channels/:id/events", async ({ request, params }) => {
-    const user = getSessionUser(request.headers.get("cookie"));
+  http.post("/channels/:id/events", async ({ request, params, cookies }) => {
+    const user = getSessionUser(cookies);
     if (!user) return HttpResponse.json(null, { status: 401 });
 
     const channelId = Number(params.id);
@@ -51,8 +51,8 @@ export const eventsHandlers = [
     return HttpResponse.json(newEvent, { status: 201 });
   }),
 
-  http.patch("/channels/:id/events/:eventId", async ({ request, params }) => {
-    const user = getSessionUser(request.headers.get("cookie"));
+  http.patch("/channels/:id/events/:eventId", async ({ request, params, cookies }) => {
+    const user = getSessionUser(cookies);
     if (!user) return HttpResponse.json(null, { status: 401 });
 
     const channelId = Number(params.id);
@@ -71,8 +71,8 @@ export const eventsHandlers = [
     return HttpResponse.json(events[idx]);
   }),
 
-  http.delete("/channels/:id/events/:eventId", ({ request, params }) => {
-    const user = getSessionUser(request.headers.get("cookie"));
+  http.delete("/channels/:id/events/:eventId", ({ params, cookies }) => {
+    const user = getSessionUser(cookies);
     if (!user) return HttpResponse.json(null, { status: 401 });
 
     const channelId = Number(params.id);

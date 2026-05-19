@@ -6,8 +6,8 @@ import { getSessionUser } from "../session";
 const events: CalendarEvent[] = [...mockEvents];
 
 export const adminHandlers = [
-  http.post("/admin/channels/:id/events", async ({ request, params }) => {
-    const user = getSessionUser(request.headers.get("cookie"));
+  http.post("/admin/channels/:id/events", async ({ request, params, cookies }) => {
+    const user = getSessionUser(cookies);
     if (!user) return HttpResponse.json(null, { status: 401 });
     if (user.role !== "ADMIN") return HttpResponse.json(null, { status: 403 });
 
@@ -33,8 +33,8 @@ export const adminHandlers = [
     return HttpResponse.json(newEvent, { status: 201 });
   }),
 
-  http.delete("/admin/events/:eventId", ({ request, params }) => {
-    const user = getSessionUser(request.headers.get("cookie"));
+  http.delete("/admin/events/:eventId", ({ params, cookies }) => {
+    const user = getSessionUser(cookies);
     if (!user) return HttpResponse.json(null, { status: 401 });
     if (user.role !== "ADMIN") return HttpResponse.json(null, { status: 403 });
 

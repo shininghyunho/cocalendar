@@ -10,8 +10,8 @@ export const channelsHandlers = [
     return HttpResponse.json(result);
   }),
 
-  http.post("/channels", async ({ request }) => {
-    const user = getSessionUser(request.headers.get("cookie"));
+  http.post("/channels", async ({ request, cookies }) => {
+    const user = getSessionUser(cookies);
     if (!user) return HttpResponse.json(null, { status: 401 });
 
     const body = (await request.json()) as {

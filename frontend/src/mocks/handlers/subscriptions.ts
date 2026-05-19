@@ -5,8 +5,8 @@ import { getSessionUser } from "../session";
 const subscriptions: { id: number; userId: number; channelId: number; createdAt: string }[] = [];
 
 export const subscriptionsHandlers = [
-  http.post("/subscriptions", async ({ request }) => {
-    const user = getSessionUser(request.headers.get("cookie"));
+  http.post("/subscriptions", async ({ request, cookies }) => {
+    const user = getSessionUser(cookies);
     if (!user) return HttpResponse.json(null, { status: 401 });
 
     const body = (await request.json()) as { channelId: number };
@@ -31,8 +31,8 @@ export const subscriptionsHandlers = [
     );
   }),
 
-  http.delete("/subscriptions/:channelId", ({ request, params }) => {
-    const user = getSessionUser(request.headers.get("cookie"));
+  http.delete("/subscriptions/:channelId", ({ params, cookies }) => {
+    const user = getSessionUser(cookies);
     if (!user) return HttpResponse.json(null, { status: 401 });
 
     const channelId = Number(params.channelId);

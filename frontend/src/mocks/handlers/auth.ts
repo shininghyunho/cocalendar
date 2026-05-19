@@ -30,8 +30,8 @@ export const authHandlers = [
     });
   }),
 
-  http.post("/auth/logout", ({ request }) => {
-    const user = getSessionUser(request.headers.get("cookie"));
+  http.post("/auth/logout", ({ cookies }) => {
+    const user = getSessionUser(cookies);
     if (!user) return HttpResponse.json(null, { status: 401 });
     return new HttpResponse(null, {
       status: 204,
