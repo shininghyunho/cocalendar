@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
 import GlobalHeader from "@/components/GlobalHeader";
+import { MSWProvider } from "@/components/MSWProvider";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -21,8 +22,10 @@ export default function RootLayout({
   return (
     <html lang="ko" className={`${inter.className} h-full antialiased`}>
       <body className="min-h-full flex flex-col">
-        <GlobalHeader />
-        <main className="flex-1">{children}</main>
+        <MSWProvider>
+          <GlobalHeader />
+          <main className="flex-1">{children}</main>
+        </MSWProvider>
       </body>
     </html>
   );
