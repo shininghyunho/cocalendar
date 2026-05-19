@@ -48,6 +48,17 @@ Before introducing anything, explicitly state all three:
 
 If any of the three is unclear, do not introduce it.
 
+## Bug Escalation
+
+If a bug fix attempt fails **2+ times**:
+1. Stop all fix attempts immediately
+2. Write a diagnosis report to `ai/research/YYYY-MM-DD-<topic>.md`
+3. Propose switching to Opus for root cause diagnosis
+4. Return to Sonnet only after root cause is confirmed
+
+Simple bugs (lint, type error, obvious logic): fix directly without escalation.
+Complex bugs (build tooling, native packages, environment differences, cross-component issues): escalate after 1 failed attempt.
+
 ## Multi-step Tasks
 
 For tasks with 2 or more steps, stop after each step and wait for feedback — do not proceed to the next step automatically.
