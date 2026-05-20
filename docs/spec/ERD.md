@@ -97,7 +97,8 @@ UNIQUE/PK 제약이 자동 생성하는 인덱스는 별도 추가하지 않는�
 ```sql
 SELECT * FROM events
 WHERE channel_id IN (?, ?, ...)
-  AND start_time >= ? AND end_time <= ?
+  AND start_time < :rangeEnd
+  AND end_time > :rangeStart
 ```
 
 - **Before**: events 전체 Seq Scan

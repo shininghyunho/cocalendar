@@ -52,7 +52,7 @@ CREATE TABLE users (
 
 CREATE TABLE channels (
     id          BIGSERIAL    PRIMARY KEY,
-    owner_id    BIGINT       NOT NULL REFERENCES users(id),
+    owner_id    BIGINT       NOT NULL REFERENCES users(id) ON DELETE RESTRICT,
     name        VARCHAR(100) NOT NULL,
     description TEXT,
     color       VARCHAR(7)   NOT NULL,
