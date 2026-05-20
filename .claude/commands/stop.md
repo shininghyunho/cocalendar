@@ -10,26 +10,26 @@
 
 1. **feature 이름 확인**
    이번 세션에서 작업한 기능/주제를 한 단어로 묻습니다. (예: `channel-creation`, `project-setup`)
-   파일명: `ai/journals/YYYY-MM-DD-<feature>.md`
+   파일명: `docs/ai/journals/YYYY-MM-DD-<feature>.md`
    - 같은 날 같은 feature의 파일이 이미 존재하면 해당 파일을 읽고 **추가(append)** 합니다.
-   - 없으면 `ai/templates/journal.md` 구조로 새 파일을 작성합니다.
+   - 없으면 `docs/ai/templates/journal.md` 구조로 새 파일을 작성합니다.
 
 2. **저널 초안 작성**
    대화 내용을 분석해 다음 항목을 채웁니다.
    - **이번 세션에서 한 일**: 완료된 작업 목록
    - **다음 세션에서 할 일**: 이어서 해야 할 작업 (우선순위 순)
-   - **ADR 작성 필요**: 이번 세션에서 내린 결정 중 `ai/decisions/`에 ADR로 남길 것
+   - **ADR 작성 필요**: 이번 세션에서 내린 결정 중 `docs/ai/decisions/`에 ADR로 남길 것
 
 3. **초안 확인**
    초안을 사용자에게 보여주고 수정 사항을 반영한 뒤 파일에 씁니다.
 
 4. **metrics 업데이트 여부 확인** *(코드 작업 시작 후에만 해당)*
-   코드 작업이 진행된 세션에서만 "ai/metrics.md 업데이트가 필요한 지표가 있나요?" 라고 묻습니다.
+   코드 작업이 진행된 세션에서만 "docs/ai/metrics.md 업데이트가 필요한 지표가 있나요?" 라고 묻습니다.
    설계·문서 작업만 한 세션에서는 이 단계를 건너뜁니다.
 
 5. **세션 회고 (선택)**
    "간단한 회고를 남기시겠습니까?" 라고 묻습니다.
-   원하면 `ai/retros/YYYY-MM-DD-retro.md` 에 다음 항목을 기록합니다.
+   원하면 `docs/ai/retros/YYYY-MM-DD-retro.md` 에 다음 항목을 기록합니다.
    - 같은 날 파일이 이미 존재하면 추가(append), 없으면 새로 작성합니다.
 
    ```markdown

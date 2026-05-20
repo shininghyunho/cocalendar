@@ -5,23 +5,23 @@ Portfolio project: calendar app for validating AI agent development skills.
 ## Directory Conventions
 
 - `docs/` — project documents (conventions, proposals, etc.); `docs/archive/` for inactive docs
-- `ai/decisions/` — ADRs (decision records)
-- `ai/journals/` — session journals (`YYYY-MM-DD-*.md`)
-- `ai/research/` — research and diagnosis notes
-- `ai/retros/` — retrospectives
-- `ai/templates/` — document templates
+- `docs/ai/decisions/` — ADRs (decision records)
+- `docs/ai/journals/` — session journals (`YYYY-MM-DD-*.md`)
+- `docs/ai/research/` — research and diagnosis notes
+- `docs/ai/retros/` — retrospectives
+- `docs/ai/templates/` — document templates
 
 ## Work Rules
 
 - Commits, PR bodies, code comments: **Korean** (overrides Superpowers English default)
 - Worktree creation exception: skip for single-file changes ≤ 10 lines
 - Before any code change (features, tooling, config, infra included): invoke `brainstorming` skill first. Ambiguity Score alone is not enough — skill invocation must precede any implementation.
-- Every code change: Issue → branch → PR. Use `docs/branch-strategy.md`.
+- Every code change: Issue → branch → PR. Use `docs/dev/branch-strategy.md`.
 
 ## Issue & PR Workflow
 
 Every code change follows: Issue → branch → PR.
-Full rules: `docs/branch-strategy.md`.
+Full rules: `docs/dev/branch-strategy.md`.
 
 ### Starting work
 1. Create Issue with `gh issue create` (use the matching template)
@@ -52,7 +52,7 @@ If any of the three is unclear, do not introduce it.
 
 If a bug fix attempt fails **2+ times**:
 1. Stop all fix attempts immediately
-2. Write a diagnosis report to `ai/research/YYYY-MM-DD-<topic>.md`
+2. Write a diagnosis report to `docs/ai/research/YYYY-MM-DD-<topic>.md`
 3. Propose switching to Opus for root cause diagnosis
 4. Return to Sonnet only after root cause is confirmed
 

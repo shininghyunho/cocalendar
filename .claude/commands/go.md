@@ -4,7 +4,7 @@ cocalendar 작업 컨텍스트를 복원하고 오늘 할 작업을 확인합니
 
 ## 순서
 
-1. `ai/journals/` 디렉토리의 파일 목록을 날짜 기준으로 확인합니다.
+1. `docs/ai/journals/` 디렉토리의 파일 목록을 날짜 기준으로 확인합니다.
    - 파일이 없으면: "첫 세션입니다. 어떤 작업부터 시작할까요?" 라고 묻고 종료합니다.
    - 파일이 있으면: 가장 최근 파일을 읽습니다.
 
@@ -18,4 +18,4 @@ cocalendar 작업 컨텍스트를 복원하고 오늘 할 작업을 확인합니
 ## 주의사항
 
 - 요약은 간결하게 합니다. 저널 내용을 그대로 읽지 않습니다.
-- 새 기능 작업을 시작할 때는 Ambiguity Score 채점(`ai/templates/ambiguity-score.md`)을 먼저 진행합니다.
+- 새 기능 작업을 시작할 때는 Ambiguity Score 채점(`docs/ai/templates/ambiguity-score.md`)을 먼저 진행합니다.
