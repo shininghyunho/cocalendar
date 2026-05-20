@@ -50,4 +50,7 @@ allOpen {
 
 tasks.withType<Test> {
 	useJUnitPlatform()
+	// Docker 29.x MinAPIVersion=1.40, but docker-java (shaded in TestContainers) defaults
+	// to 1.32 and only reads the system property `api.version` (not env DOCKER_API_VERSION).
+	systemProperty("api.version", "1.41")
 }
