@@ -1,20 +1,37 @@
 import { test, expect } from "@playwright/test";
 
-const pages = [
-  { path: "/", title: "캘린더 메인" },
-  { path: "/explore", title: "채널 탐색" },
-  { path: "/channels/test-id", title: "채널 상세" },
-  { path: "/channels/new", title: "채널 생성" },
-  { path: "/login", title: "로그인" },
-  { path: "/admin", title: "Admin 대시보드" },
-];
+test("/ 페이지 렌더링", async ({ page }) => {
+  await page.goto("/");
+  // MonthlyCalendar의 월 헤딩이 보여야 함
+  const now = new Date();
+  const monthLabel = `${now.getFullYear()}년 ${now.getMonth() + 1}월`;
+  await expect(page.getByText(monthLabel)).toBeVisible();
+});
 
-for (const { path, title } of pages) {
-  test(`${path} 페이지 렌더링`, async ({ page }) => {
-    await page.goto(path);
-    await expect(page.getByRole("heading", { name: title })).toBeVisible();
-  });
-}
+test("/explore 페이지 렌더링", async ({ page }) => {
+  await page.goto("/explore");
+  await expect(page.getByPlaceholder("채널 검색")).toBeVisible();
+});
+
+test("/channels/:id 페이지 렌더링", async ({ page }) => {
+  await page.goto("/channels/1");
+  await expect(page.getByRole("heading", { name: "카카오 공식" })).toBeVisible();
+});
+
+test("/channels/new 페이지 렌더링 (Guest → /login)", async ({ page }) => {
+  await page.goto("/channels/new");
+  await expect(page).toHaveURL("/login");
+});
+
+test("/login 페이지 렌더링", async ({ page }) => {
+  await page.goto("/login");
+  await expect(page.getByRole("heading", { name: "로그인" })).toBeVisible();
+});
+
+test("/admin 페이지 렌더링 (Guest → /)", async ({ page }) => {
+  await page.goto("/admin");
+  await expect(page).toHaveURL("/");
+});
 
 test("GlobalHeader — 로고와 탐색 링크 표시", async ({ page }) => {
   await page.goto("/");

@@ -15,17 +15,17 @@
 
 **코드 작성 전 단계** — 방법론·문서 체계 정립 중.
 
-기술 스택·데이터 모델 미확정. 제품 개요는 `docs/proposal.md` 참고.
+기술 스택·데이터 모델 미확정. 제품 개요는 `docs/product/proposal.md` 참고.
 
 ## AI 협업 방식
 
-이 프로젝트는 Claude Code와 함께 개발됩니다. 협업 규칙은 [CLAUDE.md](CLAUDE.md)와 [ai/journals/](ai/journals/)를 참고하세요.
+이 프로젝트는 Claude Code와 함께 개발됩니다. 협업 규칙은 [CLAUDE.md](CLAUDE.md)와 [docs/ai/journals/](docs/ai/journals/)를 참고하세요.
 
 ## 주요 문서
 
 | 경로 | 내용 |
 |---|---|
-| `docs/proposal.md` | 제품 개요, MVP 범위, 페르소나 |
-| `ai/decisions/` | ADR (기술·설계 의사결정 기록) |
-| `ai/journals/` | 세션 저널 |
+| `docs/product/proposal.md` | 제품 개요, MVP 범위, 페르소나 |
+| `docs/ai/decisions/` | ADR (기술·설계 의사결정 기록) |
+| `docs/ai/journals/` | 세션 저널 |
 | `CLAUDE.md` | AI 작업 규칙 및 디렉토리 컨벤션 |
